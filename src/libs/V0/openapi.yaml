@@ -94,8 +94,8 @@ paths:
                             - low
                             - medium
                             - high
-                            - max
                             - xhigh
+                            - max
                         - type: "null"
                     fast:
                       type: boolean
@@ -1441,8 +1441,8 @@ paths:
                             - low
                             - medium
                             - high
-                            - max
                             - xhigh
+                            - max
                         - type: "null"
                     fast:
                       type: boolean
@@ -2620,8 +2620,8 @@ paths:
                             - low
                             - medium
                             - high
-                            - max
                             - xhigh
+                            - max
                         - type: "null"
                     fast:
                       type: boolean
@@ -7632,8 +7632,8 @@ components:
                     - low
                     - medium
                     - high
-                    - max
                     - xhigh
+                    - max
                 - type: "null"
             fast:
               type: boolean
