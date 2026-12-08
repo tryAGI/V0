@@ -2410,6 +2410,7 @@ paths:
                               - Slack
                               - Nitrosend
                               - Datadog
+                              - Amplitude
                         appliedScripts:
                           description: Names of scripts that were applied.
                           default: []
