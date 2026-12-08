@@ -11,6 +11,10 @@ namespace V0
         /// <summary>
         ///
         /// </summary>
+        Amplitude,
+        /// <summary>
+        ///
+        /// </summary>
         Contentful,
         /// <summary>
         ///
@@ -82,6 +86,7 @@ namespace V0
         {
             return value switch
             {
+                ChatsResolveTaskRequestTaskVariant1ConnectedMcpPresetName.Amplitude => "Amplitude",
                 ChatsResolveTaskRequestTaskVariant1ConnectedMcpPresetName.Contentful => "Contentful",
                 ChatsResolveTaskRequestTaskVariant1ConnectedMcpPresetName.Context7 => "Context7",
                 ChatsResolveTaskRequestTaskVariant1ConnectedMcpPresetName.Datadog => "Datadog",
@@ -107,6 +112,7 @@ namespace V0
         {
             return value switch
             {
+                "Amplitude" => ChatsResolveTaskRequestTaskVariant1ConnectedMcpPresetName.Amplitude,
                 "Contentful" => ChatsResolveTaskRequestTaskVariant1ConnectedMcpPresetName.Contentful,
                 "Context7" => ChatsResolveTaskRequestTaskVariant1ConnectedMcpPresetName.Context7,
                 "Datadog" => ChatsResolveTaskRequestTaskVariant1ConnectedMcpPresetName.Datadog,
