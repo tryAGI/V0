@@ -16,6 +16,12 @@ namespace V0
         public global::V0.ChatsResolveTaskRequestTaskVariant4PermissionType Type { get; set; }
 
         /// <summary>
+        /// The pending tool call ID. Pass it back unchanged when provided.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("toolCallId")]
+        public string? ToolCallId { get; set; }
+
+        /// <summary>
         /// The name of the tool being permitted.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("toolName")]
@@ -69,6 +75,9 @@ namespace V0
         /// The tool call input arguments. Pass the exact input from the stopped task.
         /// </param>
         /// <param name="type"></param>
+        /// <param name="toolCallId">
+        /// The pending tool call ID. Pass it back unchanged when provided.
+        /// </param>
         /// <param name="toolDisplayName">
         /// The tool's original human-readable name from the stopped task. Display-only; pass back unchanged. Capped at 100 characters, matching the cap applied when the name is ingested from the server.
         /// </param>
@@ -88,12 +97,14 @@ namespace V0
             string toolName,
             object input,
             global::V0.ChatsResolveTaskRequestTaskVariant4PermissionType type,
+            string? toolCallId,
             string? toolDisplayName,
             string? taskNameActive,
             string? taskNameComplete,
             string? userMessage)
         {
             this.Type = type;
+            this.ToolCallId = toolCallId;
             this.ToolName = toolName ?? throw new global::System.ArgumentNullException(nameof(toolName));
             this.Input = input ?? throw new global::System.ArgumentNullException(nameof(input));
             this.ToolDisplayName = toolDisplayName;

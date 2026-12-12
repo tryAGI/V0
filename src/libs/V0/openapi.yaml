@@ -2507,6 +2507,10 @@ paths:
                                 type: string
                                 enum:
                                   - ALLOW_DYNAMIC_TOOL_STRICT
+                              toolCallId:
+                                description: The pending tool call ID. Pass it back unchanged when provided.
+                                type: string
+                                minLength: 1
                               toolName:
                                 type: string
                                 minLength: 1
