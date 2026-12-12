@@ -1226,331 +1226,339 @@ namespace V0
         /// <summary>
         ///
         /// </summary>
-        public global::V0.DeploymentsFindResponse? Type297 { get; set; }
+        public global::V0.ChatsResolveTaskResponse? Type297 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.DeploymentDetail>? Type298 { get; set; }
+        public global::V0.ChatsResolveTaskResponseError? Type298 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.DeploymentsDeleteResponse? Type299 { get; set; }
+        public global::V0.DeploymentsFindResponse? Type299 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.DeploymentsFindLogsResponse? Type300 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.DeploymentDetail>? Type300 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.DeploymentsFindLogsResponseLog>? Type301 { get; set; }
+        public global::V0.DeploymentsDeleteResponse? Type301 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.DeploymentsFindLogsResponseLog? Type302 { get; set; }
+        public global::V0.DeploymentsFindLogsResponse? Type302 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.DeploymentsFindLogsResponseLogType? Type303 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.DeploymentsFindLogsResponseLog>? Type303 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.DeploymentsFindLogsResponseLogLevel? Type304 { get; set; }
+        public global::V0.DeploymentsFindLogsResponseLog? Type304 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.DeploymentsFindErrorsResponse? Type305 { get; set; }
+        public global::V0.DeploymentsFindLogsResponseLogType? Type305 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.HooksFindResponse? Type306 { get; set; }
+        public global::V0.DeploymentsFindLogsResponseLogLevel? Type306 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.HookSummary>? Type307 { get; set; }
+        public global::V0.DeploymentsFindErrorsResponse? Type307 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.HooksDeleteResponse? Type308 { get; set; }
+        public global::V0.HooksFindResponse? Type308 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.IntegrationsVercelProjectsFindResponse? Type309 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.HookSummary>? Type309 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.VercelProjectSummary>? Type310 { get; set; }
+        public global::V0.HooksDeleteResponse? Type310 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ProjectsFindResponse? Type311 { get; set; }
+        public global::V0.IntegrationsVercelProjectsFindResponse? Type311 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.ProjectSummary>? Type312 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.VercelProjectSummary>? Type312 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ProjectsDeleteResponse? Type313 { get; set; }
+        public global::V0.ProjectsFindResponse? Type313 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ProjectsAssignResponse? Type314 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.ProjectSummary>? Type314 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ProjectsFindEnvVarsResponse? Type315 { get; set; }
+        public global::V0.ProjectsDeleteResponse? Type315 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.EnvironmentVariableSummarySchema>? Type316 { get; set; }
+        public global::V0.ProjectsAssignResponse? Type316 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ProjectsCreateEnvVarsResponse? Type317 { get; set; }
+        public global::V0.ProjectsFindEnvVarsResponse? Type317 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ProjectsUpdateEnvVarsResponse? Type318 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.EnvironmentVariableSummarySchema>? Type318 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ProjectsDeleteEnvVarsResponse? Type319 { get; set; }
+        public global::V0.ProjectsCreateEnvVarsResponse? Type319 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.ProjectsDeleteEnvVarsResponseDataItem>? Type320 { get; set; }
+        public global::V0.ProjectsUpdateEnvVarsResponse? Type320 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ProjectsDeleteEnvVarsResponseDataItem? Type321 { get; set; }
+        public global::V0.ProjectsDeleteEnvVarsResponse? Type321 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ProjectsGetEnvVarResponse? Type322 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.ProjectsDeleteEnvVarsResponseDataItem>? Type322 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.RateLimitsFindResponse? Type323 { get; set; }
+        public global::V0.ProjectsDeleteEnvVarsResponseDataItem? Type323 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.RateLimitsFindResponseDailyLimit? Type324 { get; set; }
+        public global::V0.ProjectsGetEnvVarResponse? Type324 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.AnyOf<global::V0.UserGetBillingResponseVariant1, global::V0.UserGetBillingResponseVariant2>? Type325 { get; set; }
+        public global::V0.RateLimitsFindResponse? Type325 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.UserGetBillingResponseVariant1? Type326 { get; set; }
+        public global::V0.RateLimitsFindResponseDailyLimit? Type326 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.UserGetBillingResponseVariant1Data? Type327 { get; set; }
+        public global::V0.AnyOf<global::V0.UserGetBillingResponseVariant1, global::V0.UserGetBillingResponseVariant2>? Type327 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.UserGetBillingResponseVariant1DataBillingCycle? Type328 { get; set; }
+        public global::V0.UserGetBillingResponseVariant1? Type328 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.UserGetBillingResponseVariant1DataBalance? Type329 { get; set; }
+        public global::V0.UserGetBillingResponseVariant1Data? Type329 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.UserGetBillingResponseVariant1DataOnDemand? Type330 { get; set; }
+        public global::V0.UserGetBillingResponseVariant1DataBillingCycle? Type330 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.UserGetBillingResponseVariant1DataOnDemandBlock>? Type331 { get; set; }
+        public global::V0.UserGetBillingResponseVariant1DataBalance? Type331 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.UserGetBillingResponseVariant1DataOnDemandBlock? Type332 { get; set; }
+        public global::V0.UserGetBillingResponseVariant1DataOnDemand? Type332 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.UserGetBillingResponseVariant2? Type333 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.UserGetBillingResponseVariant1DataOnDemandBlock>? Type333 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.UserGetBillingResponseVariant2Data? Type334 { get; set; }
+        public global::V0.UserGetBillingResponseVariant1DataOnDemandBlock? Type334 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.UserGetPlanResponse? Type335 { get; set; }
+        public global::V0.UserGetBillingResponseVariant2? Type335 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.UserGetPlanResponseBillingCycle? Type336 { get; set; }
+        public global::V0.UserGetBillingResponseVariant2Data? Type336 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.UserGetPlanResponseBalance? Type337 { get; set; }
+        public global::V0.UserGetPlanResponse? Type337 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.UserGetScopesResponse? Type338 { get; set; }
+        public global::V0.UserGetPlanResponseBillingCycle? Type338 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.ScopeSummary>? Type339 { get; set; }
+        public global::V0.UserGetPlanResponseBalance? Type339 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetUsageResponse? Type340 { get; set; }
+        public global::V0.UserGetScopesResponse? Type340 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.ReportsGetUsageResponseDataItem>? Type341 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.ScopeSummary>? Type341 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetUsageResponseDataItem? Type342 { get; set; }
+        public global::V0.ReportsGetUsageResponse? Type342 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetUsageResponseDataItemType? Type343 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.ReportsGetUsageResponseDataItem>? Type343 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetUsageResponseDataItemCostBreakdownStatus? Type344 { get; set; }
+        public global::V0.ReportsGetUsageResponseDataItem? Type344 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetUsageResponsePagination? Type345 { get; set; }
+        public global::V0.ReportsGetUsageResponseDataItemType? Type345 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetUsageResponseMeta? Type346 { get; set; }
+        public global::V0.ReportsGetUsageResponseDataItemCostBreakdownStatus? Type346 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetAIUsageResponse? Type347 { get; set; }
+        public global::V0.ReportsGetUsageResponsePagination? Type347 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.ReportsGetAIUsageResponseDataItem>? Type348 { get; set; }
+        public global::V0.ReportsGetUsageResponseMeta? Type348 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetAIUsageResponseDataItem? Type349 { get; set; }
+        public global::V0.ReportsGetAIUsageResponse? Type349 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetAIUsageResponsePagination? Type350 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.ReportsGetAIUsageResponseDataItem>? Type350 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetAIUsageResponseDateRange? Type351 { get; set; }
+        public global::V0.ReportsGetAIUsageResponseDataItem? Type351 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetUserActivityResponse? Type352 { get; set; }
+        public global::V0.ReportsGetAIUsageResponsePagination? Type352 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.ReportsGetUserActivityResponseDataItem>? Type353 { get; set; }
+        public global::V0.ReportsGetAIUsageResponseDateRange? Type353 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetUserActivityResponseDataItem? Type354 { get; set; }
+        public global::V0.ReportsGetUserActivityResponse? Type354 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetUserActivityResponseDataItemUser? Type355 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.ReportsGetUserActivityResponseDataItem>? Type355 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetUserActivityResponseDataItemUserTeamV0Role? Type356 { get; set; }
+        public global::V0.ReportsGetUserActivityResponseDataItem? Type356 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetUserActivityResponseMeta? Type357 { get; set; }
+        public global::V0.ReportsGetUserActivityResponseDataItemUser? Type357 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.ReportsGetUserActivityResponseMetaDateRange? Type358 { get; set; }
+        public global::V0.ReportsGetUserActivityResponseDataItemUserTeamV0Role? Type358 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersFindResponse? Type359 { get; set; }
+        public global::V0.ReportsGetUserActivityResponseMeta? Type359 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::V0.McpServersFindResponseDataItem>? Type360 { get; set; }
+        public global::V0.ReportsGetUserActivityResponseMetaDateRange? Type360 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersFindResponseDataItem? Type361 { get; set; }
+        public global::V0.McpServersFindResponse? Type361 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersFindResponseDataItemAuth? Type362 { get; set; }
+        public global::System.Collections.Generic.IList<global::V0.McpServersFindResponseDataItem>? Type362 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersFindResponseDataItemAuthType? Type363 { get; set; }
+        public global::V0.McpServersFindResponseDataItem? Type363 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersFindResponseDataItemScope? Type364 { get; set; }
+        public global::V0.McpServersFindResponseDataItemAuth? Type364 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersCreateResponse? Type365 { get; set; }
+        public global::V0.McpServersFindResponseDataItemAuthType? Type365 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersCreateResponseAuth? Type366 { get; set; }
+        public global::V0.McpServersFindResponseDataItemScope? Type366 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersCreateResponseAuthType? Type367 { get; set; }
+        public global::V0.McpServersCreateResponse? Type367 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersCreateResponseScope? Type368 { get; set; }
+        public global::V0.McpServersCreateResponseAuth? Type368 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersGetByIdResponse? Type369 { get; set; }
+        public global::V0.McpServersCreateResponseAuthType? Type369 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersGetByIdResponseAuth? Type370 { get; set; }
+        public global::V0.McpServersCreateResponseScope? Type370 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersGetByIdResponseAuthType? Type371 { get; set; }
+        public global::V0.McpServersGetByIdResponse? Type371 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersGetByIdResponseScope? Type372 { get; set; }
+        public global::V0.McpServersGetByIdResponseAuth? Type372 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersUpdateResponse? Type373 { get; set; }
+        public global::V0.McpServersGetByIdResponseAuthType? Type373 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersUpdateResponseAuth? Type374 { get; set; }
+        public global::V0.McpServersGetByIdResponseScope? Type374 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersUpdateResponseAuthType? Type375 { get; set; }
+        public global::V0.McpServersUpdateResponse? Type375 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersUpdateResponseScope? Type376 { get; set; }
+        public global::V0.McpServersUpdateResponseAuth? Type376 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersDeleteResponse? Type377 { get; set; }
+        public global::V0.McpServersUpdateResponseAuthType? Type377 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::V0.McpServersCreateOAuthAuthorizationUrlResponse? Type378 { get; set; }
+        public global::V0.McpServersUpdateResponseScope? Type378 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::V0.McpServersDeleteResponse? Type379 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::V0.McpServersCreateOAuthAuthorizationUrlResponse? Type380 { get; set; }
 
         /// <summary>
         ///

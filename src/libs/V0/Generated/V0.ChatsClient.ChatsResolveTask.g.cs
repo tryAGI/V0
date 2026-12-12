@@ -642,6 +642,43 @@ namespace V0
                                         h => h.Key,
                                         h => h.Value));
                             }
+                            // Could not verify the approved MCP tool. Retry the same approval while the task is pending.
+                            if ((int)__response.StatusCode == 503)
+                            {
+                                string? __content_503 = null;
+                                global::System.Exception? __exception_503 = null;
+                                global::V0.ChatsResolveTaskResponse? __value_503 = null;
+                                try
+                                {
+                                    if (__effectiveReadResponseAsString)
+                                    {
+                                        __content_503 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+                                        __value_503 = __content_503 is not { Length: > 0 } ? null : global::V0.ChatsResolveTaskResponse.FromJson(__content_503, JsonSerializerContext);
+                                    }
+                                    else
+                                    {
+                                        __content_503 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+
+                                        __value_503 = __content_503 is not { Length: > 0 } ? null : global::V0.ChatsResolveTaskResponse.FromJson(__content_503, JsonSerializerContext);
+                                    }
+                                }
+                                catch (global::System.Exception __ex)
+                                {
+                                    __exception_503 = __ex;
+                                }
+
+
+                                throw global::V0.ApiException<global::V0.ChatsResolveTaskResponse>.Create(
+                                    statusCode: __response.StatusCode,
+                                    message: __content_503 is { Length: > 0 } ? __content_503 : __response.ReasonPhrase ?? string.Empty,
+                                    innerException: __exception_503,
+                                    responseBody: __content_503,
+                                    responseObject: __value_503,
+                                    responseHeaders: global::System.Linq.Enumerable.ToDictionary(
+                                        __response.Headers,
+                                        h => h.Key,
+                                        h => h.Value));
+                            }
 
                             if (__effectiveReadResponseAsString)
                             {
@@ -749,7 +786,7 @@ namespace V0
         /// <param name="responseMode">
         /// Controls how the response is delivered.<br/>
         /// - `"sync"`: The response is returned immediately with the HTTP request.<br/>
-        /// - `"async"`: Returns a message placeholder immediately; use getById to poll for completion status and final output.<br/>
+        /// - `"async"`: Returns message placeholders after validation and any required MCP approval checks, without waiting for the agent to finish. Use getById to poll for completion status and final output.<br/>
         /// - `"experimental_stream"`: Returns content parts as Server-Sent Events for real-time streaming.<br/>
         /// Default Value: sync
         /// </param>

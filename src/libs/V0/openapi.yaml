@@ -106,7 +106,7 @@ paths:
                     Controls how the response is delivered.
 
                     - `"sync"`: The response is returned immediately with the HTTP request.
-                    - `"async"`: Returns a message placeholder immediately; use getById to poll for completion status and final output.
+                    - `"async"`: Returns a message placeholder after startup checks, without waiting for generation. Use getById to poll for completion status and final output.
                     - `"experimental_stream"`: Returns content parts as Server-Sent Events for real-time streaming.
                   type: string
                   enum:
@@ -119,7 +119,7 @@ paths:
                     - string
                     - "null"
                 mcpServerIds:
-                  description: Array of MCP server IDs to enable for this chat. When provided, only the specified servers will be used. When omitted, falls back to the user's enabled MCP servers.
+                  description: Custom MCP server IDs to select for this request. If omitted, the request can succeed without enabled custom servers that have no saved permission. The response does not include a structured warning when these servers are withheld. Pass authorized IDs explicitly or save Manual or Enable in v0 web (Plugins → MCP, where available) as the same user in the same workspace. The server must be enabled, and a saved Disable takes precedence. Pass an empty array to skip all custom MCP servers for this request.
                   type: array
                   items:
                     type: string
@@ -1453,7 +1453,7 @@ paths:
                     Controls how the response is delivered.
 
                     - `"sync"`: The response is returned immediately with the HTTP request.
-                    - `"async"`: Returns a message placeholder immediately; use getById to poll for completion status and final output.
+                    - `"async"`: Returns a message placeholder after startup checks, without waiting for generation. Use getById to poll for completion status and final output.
                     - `"experimental_stream"`: Returns content parts as Server-Sent Events for real-time streaming.
                   type: string
                   enum:
@@ -1461,7 +1461,7 @@ paths:
                     - async
                     - experimental_stream
                 mcpServerIds:
-                  description: Array of MCP server IDs to enable for this message. When provided, only the specified servers will be used. When omitted, falls back to the user's enabled MCP servers.
+                  description: Custom MCP server IDs to select for this request. If omitted, the request can succeed without enabled custom servers that have no saved permission. The response does not include a structured warning when these servers are withheld. Pass authorized IDs explicitly or save Manual or Enable in v0 web (Plugins → MCP, where available) as the same user in the same workspace. The server must be enabled, and a saved Disable takes precedence. Pass an empty array to skip all custom MCP servers for this request.
                   type: array
                   items:
                     type: string
@@ -2578,7 +2578,7 @@ paths:
                     Controls how the response is delivered.
 
                     - `"sync"`: The response is returned immediately with the HTTP request.
-                    - `"async"`: Returns a message placeholder immediately; use getById to poll for completion status and final output.
+                    - `"async"`: Returns message placeholders after validation and any required MCP approval checks, without waiting for the agent to finish. Use getById to poll for completion status and final output.
                     - `"experimental_stream"`: Returns content parts as Server-Sent Events for real-time streaming.
                   type: string
                   enum:
@@ -2685,6 +2685,32 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/InternalServerError"
+        "503":
+          description: Could not verify the approved MCP tool. Retry the same approval while the task is pending.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  error:
+                    type: object
+                    properties:
+                      code:
+                        type: string
+                        const: service_unavailable
+                      type:
+                        type: string
+                        const: service_unavailable
+                      message:
+                        type: string
+                    required:
+                      - code
+                      - type
+                      - message
+                    additionalProperties: false
+                required:
+                  - error
+                additionalProperties: false
       parameters:
         - name: chatId
           in: path
