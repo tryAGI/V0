@@ -45,7 +45,7 @@ namespace V0
         /// <param name="responseMode">
         /// Controls how the response is delivered.<br/>
         /// - `"sync"`: The response is returned immediately with the HTTP request.<br/>
-        /// - `"async"`: Returns a message placeholder immediately; use getById to poll for completion status and final output.<br/>
+        /// - `"async"`: Returns message placeholders after validation and any required MCP approval checks, without waiting for the agent to finish. Use getById to poll for completion status and final output.<br/>
         /// - `"experimental_stream"`: Returns content parts as Server-Sent Events for real-time streaming.<br/>
         /// Default Value: sync
         /// </param>

@@ -731,6 +731,8 @@ namespace V0
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::V0.ChatsFindVersionsResponsePagination))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::V0.ChatsFindVersionsResponseMeta))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::V0.ChatsStopResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::V0.ChatsResolveTaskResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::V0.ChatsResolveTaskResponseError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::V0.DeploymentsFindResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::V0.DeploymentDetail>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::V0.DeploymentsDeleteResponse))]

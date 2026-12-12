@@ -6,14 +6,14 @@ namespace V0
     /// <summary>
     /// Controls how the response is delivered.<br/>
     /// - `"sync"`: The response is returned immediately with the HTTP request.<br/>
-    /// - `"async"`: Returns a message placeholder immediately; use getById to poll for completion status and final output.<br/>
+    /// - `"async"`: Returns a message placeholder after startup checks, without waiting for generation. Use getById to poll for completion status and final output.<br/>
     /// - `"experimental_stream"`: Returns content parts as Server-Sent Events for real-time streaming.<br/>
     /// Default Value: sync
     /// </summary>
     public enum ChatsSendMessageRequestResponseMode
     {
         /// <summary>
-        /// Returns a message placeholder immediately; use getById to poll for completion status and final output.
+        /// Returns a message placeholder after startup checks, without waiting for generation. Use getById to poll for completion status and final output.
         /// </summary>
         Async,
         /// <summary>
