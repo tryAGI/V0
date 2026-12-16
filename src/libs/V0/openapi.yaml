@@ -2411,6 +2411,7 @@ paths:
                               - Nitrosend
                               - Datadog
                               - Amplitude
+                              - Auth0
                         appliedScripts:
                           description: Names of scripts that were applied.
                           default: []
