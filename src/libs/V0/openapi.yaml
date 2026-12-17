@@ -5577,6 +5577,8 @@ paths:
                           type: string
                         completionCost:
                           type: string
+                        vercelTokenRateCost:
+                          type: string
                         costBreakdownStatus:
                           description: Whether the cost components are estimated or unavailable. Unavailable components are omitted; totalCost remains authoritative.
                           type: string
