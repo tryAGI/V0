@@ -42,6 +42,12 @@ namespace V0
         public string? CompletionCost { get; set; }
 
         /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("vercelTokenRateCost")]
+        public string? VercelTokenRateCost { get; set; }
+
+        /// <summary>
         /// Whether the cost components are estimated or unavailable. Unavailable components are omitted; totalCost remains authoritative.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("costBreakdownStatus")]
@@ -103,6 +109,7 @@ namespace V0
         /// <param name="type"></param>
         /// <param name="promptCost"></param>
         /// <param name="completionCost"></param>
+        /// <param name="vercelTokenRateCost"></param>
         /// <param name="costBreakdownStatus">
         /// Whether the cost components are estimated or unavailable. Unavailable components are omitted; totalCost remains authoritative.
         /// </param>
@@ -125,6 +132,7 @@ namespace V0
             global::V0.ReportsGetUsageResponseDataItemType? type,
             string? promptCost,
             string? completionCost,
+            string? vercelTokenRateCost,
             global::V0.ReportsGetUsageResponseDataItemCostBreakdownStatus? costBreakdownStatus,
             string? chatId,
             string? messageId,
@@ -137,6 +145,7 @@ namespace V0
             this.Type = type;
             this.PromptCost = promptCost;
             this.CompletionCost = completionCost;
+            this.VercelTokenRateCost = vercelTokenRateCost;
             this.CostBreakdownStatus = costBreakdownStatus;
             this.TotalCost = totalCost ?? throw new global::System.ArgumentNullException(nameof(totalCost));
             this.ChatId = chatId;
