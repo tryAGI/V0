@@ -4974,16 +4974,16 @@ paths:
                     properties:
                       limit:
                         type: number
-                        description: The maximum number of daily messages allowed for free users.
+                        description: The maximum number of daily messages allowed for free users. It applies to each free team, shared by its members, and to each user across all their free scopes.
                       remaining:
                         type: number
-                        description: The number of messages the user has remaining for the day.
+                        description: The number of messages remaining today, which is the lower of the active team's shared limit and the user's own limit across their free scopes.
                       reset:
                         type: number
                         description: Unix timestamp (in milliseconds) when the daily limit resets.
                       isWithinGracePeriod:
                         type: boolean
-                        description: Whether the user is within the 48-hour grace period for new users, during which usage tracking is disabled.
+                        description: Whether both the user and the active team are within the 48-hour grace period for new accounts, during which usage tracking is disabled.
                     required:
                       - limit
                       - remaining
